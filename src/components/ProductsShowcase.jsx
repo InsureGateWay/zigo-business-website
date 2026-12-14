@@ -1,7 +1,28 @@
 import React from 'react';
-import { ExternalLink, FileSearch, Handshake, MapPinned } from 'lucide-react';
+import { ExternalLink, FileSearch, Handshake, MapPinned, MessagesSquare, Images } from 'lucide-react';
 
 const products = [
+  {
+    name: 'Zigo Omni',
+    category: 'Customer conversations & content',
+    description:
+      'Bring customer conversations, content creation, scheduling, and performance insights into one workspace, on web and mobile.',
+    href: 'https://omni.zigoai.app/',
+    icon: MessagesSquare,
+    accent: '#7A350D',
+    background: 'from-orange-50 to-amber-100/70',
+  },
+  {
+    name: 'Kesaa',
+    category: 'Photos, captions & sharing',
+    description:
+      'Organize photos and videos, prepare reusable captions, and share to your preferred apps, with optional AI caption suggestions. Contact us to learn more or join testing.',
+    href: 'mailto:info@zigoservices.com?subject=Kesaa%20enquiry',
+    cta: 'Ask about Kesaa',
+    icon: Images,
+    accent: '#7B3F00',
+    background: 'from-amber-50 to-yellow-100/70',
+  },
   {
     name: 'CheckIt24',
     category: 'On-ground verification',
@@ -26,7 +47,7 @@ const products = [
     name: 'Zigo Trust',
     category: 'Documented digital transactions',
     description:
-      'Reduce counterparty, non-delivery, and payment-dispute risk through documented deal terms, evidence-led transaction workflows, and payments processed by licensed payment partners.',
+      'Reduce counterparty, non-delivery, and payment-dispute risk through documented deal terms, evidence-led transaction workflows, and payments processed by SeerBit.',
     href: 'https://trust.zigoai.app/',
     icon: Handshake,
     accent: '#176B57',
@@ -49,12 +70,12 @@ function ProductsShowcase() {
             </h2>
           </div>
           <p className="max-w-xl text-lg leading-relaxed text-gray-500 lg:justify-self-end">
-            Our primary work is enterprise services. We also develop focused platforms for verification, enterprise knowledge, and trusted transactions.
+            Our primary work is enterprise services. Our products also support customer engagement, social sharing, verification, enterprise knowledge, and trusted transactions.
           </p>
         </div>
 
-        <div className="grid gap-6 lg:grid-cols-3">
-          {products.map(({ name, category, description, href, icon: Icon, accent, background }) => (
+        <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-3">
+          {products.map(({ name, category, description, href, cta, icon: Icon, accent, background }) => (
             <article
               key={name}
               className="group flex min-h-[360px] flex-col overflow-hidden rounded-3xl border border-gray-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl"
@@ -73,13 +94,13 @@ function ProductsShowcase() {
                 <p className="mt-3 flex-1 leading-relaxed text-gray-500">{description}</p>
                 <a
                   href={href}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  target={href.startsWith('mailto:') ? undefined : '_blank'}
+                  rel={href.startsWith('mailto:') ? undefined : 'noopener noreferrer'}
                   className="mt-7 inline-flex w-fit items-center gap-2 font-semibold transition-colors hover:opacity-75"
                   style={{ color: accent }}
-                  aria-label={`Visit ${name} (opens in a new tab)`}
+                  aria-label={href.startsWith('mailto:') ? `${cta} by email` : `Visit ${name} (opens in a new tab)`}
                 >
-                  Explore {name}
+                  {cta || `Explore ${name}`}
                   <ExternalLink className="h-4 w-4" aria-hidden="true" />
                 </a>
               </div>
