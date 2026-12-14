@@ -28,6 +28,7 @@ import EnterpriseAIService from './components/EnterpriseAIService';
 import GovernanceService from './components/GovernanceService';
 import Partners from './components/Partners';
 import ProductsShowcase from './components/ProductsShowcase';
+import Kesaa from './components/Kesaa';
 import TrustAndCredentials from './components/TrustAndCredentials';
 import Insights from './components/Insights';
 import InsightsPage from './components/InsightsPage';
@@ -86,6 +87,7 @@ function App() {
             <Route path='/services/managed-ai-services' element={<EnterpriseAIService variant='managed' />} />
             <Route path='/partners' element={<Partners />} />
             {/* Product Routes */}
+            <Route path="/products/kesaa" element={<Kesaa />} />
             <Route path="/products/data-platforms" element={<DataPlatforms />} />
             <Route path="/products/ai-solutions" element={<AISolutions />} />
             <Route path="/products/cloud-products" element={<CloudProducts />} />

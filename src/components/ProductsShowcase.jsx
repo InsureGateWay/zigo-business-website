@@ -16,12 +16,12 @@ const products = [
     name: 'Kesaa',
     category: 'Photos, captions & sharing',
     description:
-      'Organize photos and videos, prepare reusable captions, and share to your preferred apps, with optional AI caption suggestions. Contact us to learn more or join testing.',
-    href: 'mailto:info@zigoservices.com?subject=Kesaa%20enquiry',
-    cta: 'Ask about Kesaa',
+      'Organize photos and videos, prepare reusable captions, and share to your preferred apps, with optional AI caption suggestions. Explore Kesaa and find your download options.',
+    href: '/products/kesaa',
+    cta: 'Explore Kesaa',
     icon: Images,
     accent: '#7B3F00',
-    background: 'from-amber-50 to-yellow-100/70',
+    background: 'from-[#FAF7F2] to-[#E6D3BF]/70',
   },
   {
     name: 'CheckIt24',
@@ -94,11 +94,11 @@ function ProductsShowcase() {
                 <p className="mt-3 flex-1 leading-relaxed text-gray-500">{description}</p>
                 <a
                   href={href}
-                  target={href.startsWith('mailto:') ? undefined : '_blank'}
-                  rel={href.startsWith('mailto:') ? undefined : 'noopener noreferrer'}
+                  target={href.startsWith('https:') ? '_blank' : undefined}
+                  rel={href.startsWith('https:') ? 'noopener noreferrer' : undefined}
                   className="mt-7 inline-flex w-fit items-center gap-2 font-semibold transition-colors hover:opacity-75"
                   style={{ color: accent }}
-                  aria-label={href.startsWith('mailto:') ? `${cta} by email` : `Visit ${name} (opens in a new tab)`}
+                  aria-label={href.startsWith('https:') ? `Visit ${name} (opens in a new tab)` : `Explore ${name}`}
                 >
                   {cta || `Explore ${name}`}
                   <ExternalLink className="h-4 w-4" aria-hidden="true" />

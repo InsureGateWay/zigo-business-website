@@ -7,6 +7,7 @@ const template = await readFile(join(dist, 'index.html'), 'utf8');
 const baseUrl = 'https://www.zigoservices.com';
 
 const pages = {
+  '/products/kesaa': ['Kesaa | Photos, Captions & Sharing | Zigo Services', 'Discover Kesaa: organize photos and videos, prepare captions and share to your favourite apps. Find Android testing access and Apple availability.'],
   '/': ['AI, Data, Cloud & Software Solutions | Zigo Business', 'From business challenge to working technology. We design, build and support practical AI, data, cloud and software solutions around your organisation.'],
   '/about': ['About Zigo Business Solutions | Technology Partner in Nigeria', 'Learn how Zigo Business Solutions delivers practical, secure and scalable data, AI, cloud and digital transformation services for organisations across Africa.'],
   '/services': ['Enterprise Technology Services in Nigeria | Zigo Business', 'Explore Zigo Business services for data, artificial intelligence, cloud infrastructure, applications, digital platforms and IT consulting.'],
