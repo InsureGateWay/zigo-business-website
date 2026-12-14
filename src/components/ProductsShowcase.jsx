@@ -41,7 +41,7 @@ const products = [
     href: 'https://zigoai.app/',
     icon: FileSearch,
     accent: '#7D582E',
-    background: 'from-[#f8f1e7] to-[#ECD5AB]/60',
+    background: 'from-[#f8f1e7] to-[#E6D3BF]/60',
   },
   {
     name: 'Zigo Trust',

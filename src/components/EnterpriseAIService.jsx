@@ -4,7 +4,7 @@ import ServiceLanding from './ServiceLanding';
 const variants = {
   readiness: {
     eyebrow: 'AI Readiness & Strategy',
-    title: <>Adopt enterprise AI with a <span className='font-bold text-[#ECD5AB]'>clear business case.</span></>,
+    title: <>Adopt enterprise AI with a <span className='font-bold text-[#7D582E]'>clear business case.</span></>,
     intro: 'We identify where AI can make a practical difference, assess your current environment, and create a prioritised roadmap for secure implementation.',
     services: [
       { title: 'Use-case discovery', text: 'Find high-value, feasible opportunities across teams and workflows.' },
@@ -15,7 +15,7 @@ const variants = {
   },
   governance: {
     eyebrow: 'AI Governance & Security',
-    title: <>Enable AI without losing <span className='font-bold text-[#ECD5AB]'>control of data and risk.</span></>,
+    title: <>Enable AI without losing <span className='font-bold text-[#7D582E]'>control of data and risk.</span></>,
     intro: 'Zigo helps organisations establish the policies, access controls, information protection, and operating practices required for responsible enterprise AI.',
     services: [
       { title: 'Policies & accountability', text: 'Define acceptable use, ownership, review, and escalation responsibilities.' },
@@ -26,7 +26,7 @@ const variants = {
   },
   managed: {
     eyebrow: 'Managed AI Services',
-    title: <>Keep enterprise AI useful, governed, and <span className='font-bold text-[#ECD5AB]'>improving.</span></>,
+    title: <>Keep enterprise AI useful, governed, and <span className='font-bold text-[#7D582E]'>improving.</span></>,
     intro: 'We provide ongoing technical, operational, and adoption support after launch so AI becomes a dependable business capability.',
     services: [
       { title: 'AI operations support', text: 'Support users, configurations, integrations, and controlled change.' },

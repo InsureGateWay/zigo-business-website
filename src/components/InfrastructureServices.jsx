@@ -183,16 +183,16 @@ function InfrastructureServices() {
                 <div className="absolute inset-0 flex items-center justify-center">
                   <Server className="w-32 h-32 text-white/90" strokeWidth={1} />
                 </div>
-                <div className="absolute -top-4 -right-4 w-16 h-16 bg-[#ECD5AB] rounded-xl flex items-center justify-center shadow-lg">
+                <div className="absolute -top-4 -right-4 w-16 h-16 bg-[#E6D3BF] rounded-xl flex items-center justify-center shadow-lg">
                   <Cloud className="w-8 h-8 text-[#7D582E]" />
                 </div>
-                <div className="absolute -bottom-4 -left-4 w-16 h-16 bg-[#ECD5AB] rounded-xl flex items-center justify-center shadow-lg">
+                <div className="absolute -bottom-4 -left-4 w-16 h-16 bg-[#E6D3BF] rounded-xl flex items-center justify-center shadow-lg">
                   <Network className="w-8 h-8 text-[#7D582E]" />
                 </div>
-                <div className="absolute top-1/2 -right-8 -translate-y-1/2 w-16 h-16 bg-[#ECD5AB] rounded-xl flex items-center justify-center shadow-lg">
+                <div className="absolute top-1/2 -right-8 -translate-y-1/2 w-16 h-16 bg-[#E6D3BF] rounded-xl flex items-center justify-center shadow-lg">
                   <HardDrive className="w-8 h-8 text-[#7D582E]" />
                 </div>
-                <div className="absolute top-1/2 -left-8 -translate-y-1/2 w-16 h-16 bg-[#ECD5AB] rounded-xl flex items-center justify-center shadow-lg">
+                <div className="absolute top-1/2 -left-8 -translate-y-1/2 w-16 h-16 bg-[#E6D3BF] rounded-xl flex items-center justify-center shadow-lg">
                   <Database className="w-8 h-8 text-[#7D582E]" />
                 </div>
               </div>
@@ -227,7 +227,7 @@ function InfrastructureServices() {
               >
                 <div className="flex items-start gap-4">
                   <div className="flex-shrink-0">
-                    <div className="w-14 h-14 rounded-xl bg-[#ECD5AB]/20 flex items-center justify-center transition-all duration-300 group-hover:bg-[#ECD5AB] group-hover:scale-110">
+                    <div className="w-14 h-14 rounded-xl bg-[#E6D3BF]/20 flex items-center justify-center transition-all duration-300 group-hover:bg-[#E6D3BF] group-hover:scale-110">
                       <div className="text-[#7D582E]">
                         {service.icon}
                       </div>
@@ -277,7 +277,7 @@ function InfrastructureServices() {
                 }`}
                 style={{ transitionDelay: `${index * 100}ms` }}
               >
-                <div className="w-12 h-12 rounded-xl bg-[#ECD5AB]/20 flex items-center justify-center mb-4 text-[#7D582E]">
+                <div className="w-12 h-12 rounded-xl bg-[#E6D3BF]/20 flex items-center justify-center mb-4 text-[#7D582E]">
                   {benefit.icon}
                 </div>
                 <h3 className="font-semibold text-gray-800 mb-2">{benefit.title}</h3>

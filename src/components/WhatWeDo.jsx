@@ -62,9 +62,9 @@ function WhatWeDo() {
             <Link
               key={title}
               to={link}
-              className="group rounded-2xl border border-gray-100 bg-white p-7 transition-all hover:-translate-y-1 hover:border-[#ECD5AB] hover:shadow-xl"
+              className="group rounded-2xl border border-gray-100 bg-white p-7 transition-all hover:-translate-y-1 hover:border-[#E6D3BF] hover:shadow-xl"
             >
-              <div className="mb-6 flex h-12 w-12 items-center justify-center rounded-xl bg-[#ECD5AB]/55 text-[#7D582E] transition-transform group-hover:scale-110">
+              <div className="mb-6 flex h-12 w-12 items-center justify-center rounded-xl bg-[#E6D3BF]/55 text-[#7D582E] transition-transform group-hover:scale-110">
                 <Icon className="h-6 w-6" strokeWidth={1.6} aria-hidden="true" />
               </div>
               <div className="flex items-start justify-between gap-4">
@@ -79,7 +79,7 @@ function WhatWeDo() {
         </div>
 
         <div className="mt-10 text-center">
-          <Link to="/services" className="inline-flex items-center gap-2 font-semibold text-[#7D582E] hover:text-[#5f421f]">
+          <Link to="/services" className="inline-flex items-center gap-2 font-semibold text-[#7D582E] hover:text-[#7D582E] hover:underline">
             Explore Our Services
             <ArrowUpRight className="h-4 w-4" />
           </Link>

@@ -16,28 +16,28 @@ function SolutionPageTemplate({
 }) {
   return (
     <main className="overflow-hidden bg-white">
-      <section className="relative bg-[#5f421f] px-6 py-20 text-white md:py-28">
-        <div className="absolute -right-24 -top-24 h-96 w-96 rounded-full bg-white/5" />
-        <div className="absolute -bottom-48 -left-28 h-[28rem] w-[28rem] rounded-full bg-[#ECD5AB]/10" />
+      <section className="relative bg-[#E6D3BF] px-6 py-20 text-[#3B2A18] md:py-28">
+        <div className="absolute -right-24 -top-24 h-96 w-96 rounded-full bg-white/60" />
+        <div className="absolute -bottom-48 -left-28 h-[28rem] w-[28rem] rounded-full bg-[#E6D3BF]/10" />
 
         <div className="relative mx-auto grid max-w-7xl items-center gap-14 lg:grid-cols-[1.05fr_0.95fr]">
           <div>
-            <span className="text-sm font-semibold uppercase tracking-widest text-[#ECD5AB]">{eyebrow}</span>
+            <span className="text-sm font-semibold uppercase tracking-widest text-[#7D582E]">{eyebrow}</span>
             <h1 className="mt-5 max-w-4xl text-4xl font-light leading-tight md:text-6xl">
-              {title} <span className="font-bold text-[#ECD5AB]">{highlightedTitle}</span>
+              {title} <span className="font-bold text-[#7D582E]">{highlightedTitle}</span>
             </h1>
-            <p className="mt-6 max-w-2xl text-lg leading-relaxed text-white/75">{description}</p>
+            <p className="mt-6 max-w-2xl text-lg leading-relaxed text-[#3B2A18]">{description}</p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <Link
                 to="/contact"
-                className="inline-flex items-center justify-center gap-2 rounded-full bg-[#ECD5AB] px-7 py-3.5 font-semibold text-[#5f421f] transition-all hover:-translate-y-0.5 hover:bg-white hover:shadow-xl"
+                className="inline-flex items-center justify-center gap-2 rounded-full bg-white/70 px-7 py-3.5 font-semibold text-[#7D582E] transition-all hover:-translate-y-0.5 hover:bg-white hover:shadow-xl"
               >
                 Book a Consultation
                 <ArrowRight className="h-4 w-4" />
               </Link>
               <a
                 href="#solution-capabilities"
-                className="inline-flex items-center justify-center rounded-full border border-white/25 px-7 py-3.5 font-semibold text-white transition-colors hover:border-white hover:bg-white/10"
+                className="inline-flex items-center justify-center rounded-full border border-[#7D582E]/20 px-7 py-3.5 font-semibold text-[#3B2A18] transition-colors hover:border-[#7D582E]/20 hover:bg-white/60"
               >
                 Explore Capabilities
               </a>
@@ -45,9 +45,9 @@ function SolutionPageTemplate({
           </div>
 
           <div className="relative mx-auto flex h-72 w-72 items-center justify-center md:h-80 md:w-80">
-            <div className="absolute inset-0 rounded-full border border-white/15 bg-white/10 backdrop-blur-sm" />
-            <div className="absolute inset-8 rounded-full border border-white/10" />
-            <div className="relative flex h-32 w-32 items-center justify-center rounded-[2rem] bg-[#ECD5AB] text-[#5f421f] shadow-2xl">
+            <div className="absolute inset-0 rounded-full border border-[#7D582E]/20 bg-white/60 backdrop-blur-sm" />
+            <div className="absolute inset-8 rounded-full border border-[#7D582E]/20" />
+            <div className="relative flex h-32 w-32 items-center justify-center rounded-[2rem] bg-white/70 text-[#7D582E] shadow-2xl">
               <HeroIcon className="h-16 w-16" strokeWidth={1.25} aria-hidden="true" />
             </div>
             {offerings.slice(0, 4).map(({ icon: Icon, title: offeringTitle }, index) => {
@@ -87,9 +87,9 @@ function SolutionPageTemplate({
 
           <div className="grid gap-6 md:grid-cols-2">
             {offerings.map(({ icon: Icon, title: offeringTitle, description: offeringDescription, features }) => (
-              <article key={offeringTitle} className="rounded-3xl border border-gray-100 bg-white p-8 shadow-sm transition-all hover:-translate-y-1 hover:border-[#ECD5AB] hover:shadow-xl">
+              <article key={offeringTitle} className="rounded-3xl border border-gray-100 bg-white p-8 shadow-sm transition-all hover:-translate-y-1 hover:border-[#E6D3BF] hover:shadow-xl">
                 <div className="flex items-start gap-5">
-                  <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-[#ECD5AB]/60 text-[#7D582E]">
+                  <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-[#E6D3BF]/60 text-[#7D582E]">
                     <Icon className="h-7 w-7" strokeWidth={1.6} aria-hidden="true" />
                   </div>
                   <div>
@@ -121,7 +121,7 @@ function SolutionPageTemplate({
           </div>
           <div className="grid gap-6 md:grid-cols-3">
             {useCases.map(({ title: useCaseTitle, description: useCaseDescription }, index) => (
-              <article key={useCaseTitle} className="rounded-3xl border border-[#ECD5AB]/55 bg-white p-8">
+              <article key={useCaseTitle} className="rounded-3xl border border-[#E6D3BF]/55 bg-white p-8">
                 <span className="text-sm font-bold tracking-widest text-[#7D582E]/40">0{index + 1}</span>
                 <h3 className="mt-6 text-2xl font-semibold text-gray-900">{useCaseTitle}</h3>
                 <p className="mt-4 leading-relaxed text-gray-500">{useCaseDescription}</p>
@@ -162,12 +162,12 @@ function SolutionPageTemplate({
       </section>
 
       <section className="px-6 pb-20">
-        <div className="mx-auto max-w-5xl rounded-[2rem] bg-[#5f421f] px-6 py-12 text-center text-white md:px-12 md:py-16">
+        <div className="mx-auto max-w-5xl rounded-[2rem] bg-[#E6D3BF] px-6 py-12 text-center text-[#3B2A18] md:px-12 md:py-16">
           <h2 className="text-3xl font-semibold md:text-4xl">{ctaTitle}</h2>
-          <p className="mx-auto mt-4 max-w-2xl text-lg leading-relaxed text-white/70">{ctaDescription}</p>
+          <p className="mx-auto mt-4 max-w-2xl text-lg leading-relaxed text-[#3B2A18]">{ctaDescription}</p>
           <Link
             to="/contact"
-            className="mt-7 inline-flex items-center gap-2 rounded-full bg-[#ECD5AB] px-7 py-3.5 font-semibold text-[#5f421f] transition-all hover:-translate-y-0.5 hover:bg-white hover:shadow-xl"
+            className="mt-7 inline-flex items-center gap-2 rounded-full bg-white/70 px-7 py-3.5 font-semibold text-[#7D582E] transition-all hover:-translate-y-0.5 hover:bg-white hover:shadow-xl"
           >
             Book a Consultation
             <ArrowRight className="h-4 w-4" />

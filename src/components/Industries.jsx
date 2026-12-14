@@ -46,7 +46,7 @@ function Industries() {
     <section className="bg-[#faf7f2] px-6 py-24">
       <div className="mx-auto max-w-7xl">
         <div className="mx-auto mb-14 max-w-3xl text-center">
-          <span className="inline-block rounded-full bg-[#ECD5AB] px-4 py-2 text-sm font-semibold uppercase tracking-widest text-[#7D582E]">
+          <span className="inline-block rounded-full bg-[#E6D3BF] px-4 py-2 text-sm font-semibold uppercase tracking-widest text-[#7D582E]">
             Industries We Support
           </span>
           <h2 className="mt-6 text-4xl font-light leading-tight text-gray-900 md:text-5xl">
@@ -59,8 +59,8 @@ function Industries() {
 
         <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
           {industries.map(({ icon: Icon, name, description, solutions }) => (
-            <article key={name} className="rounded-2xl border border-[#ECD5AB]/45 bg-white p-7 shadow-sm transition-all hover:-translate-y-1 hover:shadow-lg">
-              <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-xl bg-[#ECD5AB]/50 text-[#7D582E]">
+            <article key={name} className="rounded-2xl border border-[#E6D3BF]/45 bg-white p-7 shadow-sm transition-all hover:-translate-y-1 hover:shadow-lg">
+              <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-xl bg-[#E6D3BF]/50 text-[#7D582E]">
                 <Icon className="h-6 w-6" strokeWidth={1.6} aria-hidden="true" />
               </div>
               <h3 className="text-xl font-semibold text-gray-900">{name}</h3>

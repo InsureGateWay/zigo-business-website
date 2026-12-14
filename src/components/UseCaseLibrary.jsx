@@ -141,18 +141,18 @@ export default function UseCaseLibrary() {
 
   return (
     <main className="overflow-hidden bg-white">
-      <section className="relative bg-[#5f421f] px-6 py-20 text-white md:py-28">
-        <div className="absolute -right-24 -top-28 h-96 w-96 rounded-full bg-white/5" />
+      <section className="relative bg-[#E6D3BF] px-6 py-20 text-[#3B2A18] md:py-28">
+        <div className="absolute -right-24 -top-28 h-96 w-96 rounded-full bg-white/60" />
         <div className="relative mx-auto max-w-7xl">
-          <span className="text-sm font-semibold uppercase tracking-widest text-[#ECD5AB]">AI & Data Use Case Library</span>
+          <span className="text-sm font-semibold uppercase tracking-widest text-[#7D582E]">AI & Data Use Case Library</span>
           <h1 className="mt-5 max-w-4xl text-4xl font-light leading-tight md:text-6xl">
-            Find the right opportunity for <span className="font-bold text-[#ECD5AB]">where you are now.</span>
+            Find the right opportunity for <span className="font-bold text-[#7D582E]">where you are now.</span>
           </h1>
-          <p className="mt-6 max-w-3xl text-lg leading-relaxed text-white/75">
+          <p className="mt-6 max-w-3xl text-lg leading-relaxed text-[#3B2A18]">
             Explore practical AI and data opportunities across five industries, organised by the likely delivery horizon—not by hype or technology alone.
           </p>
-          <div className="mt-9 flex flex-wrap gap-3 text-sm text-white/75">
-            {horizons.map((horizon) => <span key={horizon.key} className="rounded-full border border-white/20 bg-white/10 px-4 py-2">{horizon.label} · {horizon.timing}</span>)}
+          <div className="mt-9 flex flex-wrap gap-3 text-sm text-[#3B2A18]">
+            {horizons.map((horizon) => <span key={horizon.key} className="rounded-full border border-[#7D582E]/20 bg-white/60 px-4 py-2">{horizon.label} · {horizon.timing}</span>)}
           </div>
         </div>
       </section>
@@ -166,7 +166,7 @@ export default function UseCaseLibrary() {
 
           <div className="flex gap-3 overflow-x-auto pb-3" role="tablist" aria-label="Industry categories">
             {industries.map(({ id, name, icon: Icon }) => (
-              <button key={id} type="button" role="tab" aria-selected={activeIndustry === id} onClick={() => setActiveIndustry(id)} className={`inline-flex shrink-0 items-center gap-2 rounded-full border px-5 py-3 text-sm font-semibold transition ${activeIndustry === id ? 'border-[#7D582E] bg-[#7D582E] text-white' : 'border-gray-200 bg-white text-gray-600 hover:border-[#ECD5AB] hover:text-[#7D582E]'}`}>
+              <button key={id} type="button" role="tab" aria-selected={activeIndustry === id} onClick={() => setActiveIndustry(id)} className={`inline-flex shrink-0 items-center gap-2 rounded-full border px-5 py-3 text-sm font-semibold transition ${activeIndustry === id ? 'border-[#7D582E] bg-[#7D582E] text-white' : 'border-gray-200 bg-white text-gray-600 hover:border-[#E6D3BF] hover:text-[#7D582E]'}`}>
                 <Icon className="h-4 w-4" strokeWidth={1.7} />
                 {name}
               </button>
@@ -175,19 +175,19 @@ export default function UseCaseLibrary() {
 
           <div className="mt-8 rounded-3xl bg-[#faf7f2] p-6 md:p-9">
             <div className="flex max-w-4xl items-start gap-4">
-              <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-[#ECD5AB] text-[#7D582E]"><SelectedIcon className="h-6 w-6" /></div>
+              <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-[#E6D3BF] text-[#7D582E]"><SelectedIcon className="h-6 w-6" /></div>
               <div><h2 className="text-2xl font-semibold text-gray-900 md:text-3xl">{selected.name}</h2><p className="mt-2 leading-relaxed text-gray-600">{selected.summary}</p></div>
             </div>
 
             <div className="mt-9 grid gap-6 lg:grid-cols-3">
               {horizons.map((horizon, index) => (
-                <article key={horizon.key} className="rounded-2xl border border-[#ECD5AB]/55 bg-white p-6 shadow-sm">
+                <article key={horizon.key} className="rounded-2xl border border-[#E6D3BF]/55 bg-white p-6 shadow-sm">
                   <div className="flex items-center justify-between gap-4"><span className="text-xs font-bold uppercase tracking-widest text-[#7D582E]">{horizon.label}</span><span className="rounded-full bg-[#faf7f2] px-3 py-1 text-xs font-semibold text-gray-500">{horizon.timing}</span></div>
                   <p className="mt-4 min-h-16 text-sm leading-relaxed text-gray-500">{horizon.description}</p>
                   <div className="mt-6 space-y-5 border-t border-gray-100 pt-6">
                     {selected.cases[horizon.key].map(([title, description]) => (
                       <div key={title} className="flex gap-3">
-                        <div className={`mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full ${index === 0 ? 'bg-emerald-50 text-emerald-700' : index === 1 ? 'bg-amber-50 text-amber-700' : 'bg-[#ECD5AB]/50 text-[#7D582E]'}`}><Check className="h-3.5 w-3.5" strokeWidth={2.2} /></div>
+                        <div className={`mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full ${index === 0 ? 'bg-emerald-50 text-emerald-700' : index === 1 ? 'bg-amber-50 text-amber-700' : 'bg-[#E6D3BF]/50 text-[#7D582E]'}`}><Check className="h-3.5 w-3.5" strokeWidth={2.2} /></div>
                         <div><h3 className="font-semibold text-gray-900">{title}</h3><p className="mt-1 text-sm leading-relaxed text-gray-500">{description}</p></div>
                       </div>
                     ))}
@@ -200,11 +200,11 @@ export default function UseCaseLibrary() {
       </section>
 
       <section className="px-6 pb-20">
-        <div className="mx-auto max-w-5xl rounded-[2rem] bg-[#5f421f] px-6 py-12 text-center text-white md:px-12 md:py-16">
-          <RadioTower className="mx-auto h-9 w-9 text-[#ECD5AB]" strokeWidth={1.5} />
+        <div className="mx-auto max-w-5xl rounded-[2rem] bg-[#E6D3BF] px-6 py-12 text-center text-[#3B2A18] md:px-12 md:py-16">
+          <RadioTower className="mx-auto h-9 w-9 text-[#7D582E]" strokeWidth={1.5} />
           <h2 className="mt-5 text-3xl font-semibold md:text-4xl">Which use cases are right for your organisation?</h2>
-          <p className="mx-auto mt-4 max-w-2xl text-lg leading-relaxed text-white/70">The best starting point depends on value, data readiness, risk, and adoption—not the most ambitious idea on the list.</p>
-          <Link to="/contact" className="mt-7 inline-flex items-center gap-2 rounded-full bg-[#ECD5AB] px-7 py-3.5 font-semibold text-[#5f421f] transition-all hover:-translate-y-0.5 hover:bg-white hover:shadow-xl">Discuss your priorities <ArrowRight className="h-4 w-4" /></Link>
+          <p className="mx-auto mt-4 max-w-2xl text-lg leading-relaxed text-[#3B2A18]">The best starting point depends on value, data readiness, risk, and adoption—not the most ambitious idea on the list.</p>
+          <Link to="/contact" className="mt-7 inline-flex items-center gap-2 rounded-full bg-white/70 px-7 py-3.5 font-semibold text-[#7D582E] transition-all hover:-translate-y-0.5 hover:bg-white hover:shadow-xl">Discuss your priorities <ArrowRight className="h-4 w-4" /></Link>
         </div>
       </section>
     </main>

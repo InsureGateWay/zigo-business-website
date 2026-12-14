@@ -31,8 +31,8 @@ export default function TrustAndCredentials() {
           </div>
           <div className='grid gap-4 md:grid-cols-3'>
             {trustPoints.map(({ icon: Icon, title, description }) => (
-              <article key={title} className='rounded-3xl border border-[#ECD5AB]/60 bg-[#faf7f2] p-7'>
-                <div className='flex h-12 w-12 items-center justify-center rounded-2xl bg-[#ECD5AB] text-[#7D582E]'><Icon className='h-6 w-6' aria-hidden='true' /></div>
+              <article key={title} className='rounded-3xl border border-[#E6D3BF]/60 bg-[#faf7f2] p-7'>
+                <div className='flex h-12 w-12 items-center justify-center rounded-2xl bg-[#E6D3BF] text-[#7D582E]'><Icon className='h-6 w-6' aria-hidden='true' /></div>
                 <h3 className='mt-6 text-xl font-semibold text-gray-900'>{title}</h3>
                 <p className='mt-3 text-sm leading-relaxed text-gray-600'>{description}</p>
               </article>
@@ -45,16 +45,16 @@ export default function TrustAndCredentials() {
           <p className='mt-3 max-w-3xl text-gray-500'>Meet the experienced professionals involved in shaping and delivering our work.</p>
           <div className='mt-7 grid gap-5 md:grid-cols-2 xl:grid-cols-4'>
             {team.map(({ name, role, focus, initials, photo, linkedin }) => (
-              <a key={name} href={linkedin} target='_blank' rel='noopener noreferrer' className='group flex items-center gap-5 rounded-3xl border border-gray-100 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:border-[#ECD5AB] hover:shadow-lg' aria-label={`${name}, ${role} on LinkedIn`}>
-                {photo ? <img src={photo} alt='' className='h-16 w-16 shrink-0 rounded-2xl object-cover object-center' /> : <span className='flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl bg-[#ECD5AB] text-lg font-bold text-[#5f421f]' aria-hidden='true'>{initials}</span>}
+              <a key={name} href={linkedin} target='_blank' rel='noopener noreferrer' className='group flex items-center gap-5 rounded-3xl border border-gray-100 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:border-[#E6D3BF] hover:shadow-lg' aria-label={`${name}, ${role} on LinkedIn`}>
+                {photo ? <img src={photo} alt='' className='h-16 w-16 shrink-0 rounded-2xl object-cover object-center' /> : <span className='flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl bg-[#E6D3BF] text-lg font-bold text-[#7D582E]' aria-hidden='true'>{initials}</span>}
                 <span className='min-w-0'><span className='flex items-center gap-2 text-xl font-semibold text-gray-900'>{name}<ArrowUpRight className='h-4 w-4 shrink-0 text-[#7D582E] transition group-hover:translate-x-0.5 group-hover:-translate-y-0.5' /></span><span className='mt-1 block text-sm font-medium text-[#7D582E]'>{role}</span><span className='mt-2 block text-sm leading-relaxed text-gray-500'>{focus}</span></span>
               </a>
             ))}
           </div>
         </div>
-        <div className='mt-10 flex flex-col items-start justify-between gap-5 rounded-3xl bg-[#5f421f] px-7 py-8 text-white md:flex-row md:items-center md:px-10'>
-          <div><p className='text-sm font-semibold uppercase tracking-widest text-[#ECD5AB]'>Meet the delivery team</p><p className='mt-2 max-w-2xl text-white/75'>For a qualified requirement, we introduce the experienced people responsible for discovery and delivery before the engagement is agreed. Where programme scale requires it, we can collaborate with larger integrators.</p></div>
-          <Link to='/contact' className='inline-flex shrink-0 items-center gap-2 rounded-full bg-[#ECD5AB] px-6 py-3 font-semibold text-[#5f421f] hover:bg-white'>Start a conversation <ArrowUpRight className='h-4 w-4' /></Link>
+        <div className='mt-10 flex flex-col items-start justify-between gap-5 rounded-3xl bg-[#E6D3BF] px-7 py-8 text-[#3B2A18] md:flex-row md:items-center md:px-10'>
+          <div><p className='text-sm font-semibold uppercase tracking-widest text-[#7D582E]'>Meet the delivery team</p><p className='mt-2 max-w-2xl text-[#3B2A18]'>For a qualified requirement, we introduce the experienced people responsible for discovery and delivery before the engagement is agreed. Where programme scale requires it, we can collaborate with larger integrators.</p></div>
+          <Link to='/contact' className='inline-flex shrink-0 items-center gap-2 rounded-full bg-white/70 px-6 py-3 font-semibold text-[#7D582E] hover:bg-white'>Start a conversation <ArrowUpRight className='h-4 w-4' /></Link>
         </div>
       </div>
     </section>

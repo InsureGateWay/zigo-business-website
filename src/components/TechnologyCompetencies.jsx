@@ -24,7 +24,7 @@ export default function TechnologyCompetencies() {
           </div>
           <ul className='grid gap-3 sm:grid-cols-2'>
             {technologies.map(([name, detail, logo]) => (
-              <li key={name} className='flex items-center gap-4 rounded-2xl border border-[#ECD5AB]/55 bg-white px-5 py-4 shadow-sm'>
+              <li key={name} className='flex items-center gap-4 rounded-2xl border border-[#E6D3BF]/55 bg-white px-5 py-4 shadow-sm'>
                 <span className='flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[#faf7f2] p-2.5' aria-hidden='true'>
                   <img src={logo} alt='' loading='lazy' className='h-full w-full object-contain' />
                 </span>

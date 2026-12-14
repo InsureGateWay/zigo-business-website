@@ -47,18 +47,18 @@ export default function Insights() {
           <button type="button" onClick={() => moveCarousel(-1)} className="rounded-full border border-[#7D582E]/25 bg-white p-3 text-[#7D582E] transition hover:border-[#7D582E] hover:shadow-md" aria-label="Previous insight">
             <ArrowLeft className="h-5 w-5" aria-hidden="true" />
           </button>
-          <button type="button" onClick={() => moveCarousel(1)} className="rounded-full bg-[#7D582E] p-3 text-white transition hover:bg-[#5f421f] hover:shadow-md" aria-label="Next insight">
+          <button type="button" onClick={() => moveCarousel(1)} className="rounded-full bg-[#7D582E] p-3 text-white transition hover:bg-[#E6D3BF] hover:text-[#3B2A18] hover:shadow-md" aria-label="Next insight">
             <ArrowRight className="h-5 w-5" aria-hidden="true" />
           </button>
         </div>
 
         <div ref={carouselRef} className="mt-5 flex snap-x snap-mandatory gap-6 overflow-x-auto pb-5 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden" role="region" aria-label="Zigo insights" tabIndex="0">
           {stories.map((story) => (
-            <article key={story.href} className="flex min-w-[88%] snap-start flex-col rounded-3xl border border-[#ECD5AB]/70 bg-white p-8 shadow-sm transition hover:-translate-y-1 hover:shadow-xl sm:min-w-[70%] md:p-10 lg:min-w-[calc(50%-0.75rem)]">
+            <article key={story.href} className="flex min-w-[88%] snap-start flex-col rounded-3xl border border-[#E6D3BF]/70 bg-white p-8 shadow-sm transition hover:-translate-y-1 hover:shadow-xl sm:min-w-[70%] md:p-10 lg:min-w-[calc(50%-0.75rem)]">
               <p className="text-xs font-semibold uppercase tracking-widest text-[#7D582E]">{story.topic}</p>
               <h3 className="mt-5 text-2xl font-semibold leading-snug text-gray-900 md:text-3xl">{story.title}</h3>
               <p className="mt-5 flex-1 leading-relaxed text-gray-600">{story.excerpt}</p>
-              <a href={story.href} target="_blank" rel="noreferrer" className="mt-8 inline-flex items-center gap-2 font-semibold text-[#7D582E] transition-colors hover:text-[#5f421f]">
+              <a href={story.href} target="_blank" rel="noreferrer" className="mt-8 inline-flex items-center gap-2 font-semibold text-[#7D582E] transition-colors hover:text-[#7D582E] hover:underline">
                 Read the full story on Medium <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
               </a>
             </article>

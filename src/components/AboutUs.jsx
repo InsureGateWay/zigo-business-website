@@ -53,12 +53,12 @@ function AboutUs() {
   return (
     <main className="overflow-hidden bg-white">
       <section className="relative bg-[#faf7f2] px-6 py-20 md:py-28">
-        <div className="absolute -right-24 -top-24 h-80 w-80 rounded-full bg-[#ECD5AB]/25" />
+        <div className="absolute -right-24 -top-24 h-80 w-80 rounded-full bg-[#E6D3BF]/25" />
         <div className="absolute -bottom-36 -left-28 h-96 w-96 rounded-full bg-[#7D582E]/5" />
 
         <div className="relative mx-auto grid max-w-7xl items-center gap-14 lg:grid-cols-[1.05fr_0.95fr]">
           <div>
-            <span className="inline-block rounded-full bg-[#ECD5AB] px-4 py-2 text-sm font-semibold uppercase tracking-widest text-[#7D582E]">
+            <span className="inline-block rounded-full bg-[#E6D3BF] px-4 py-2 text-sm font-semibold uppercase tracking-widest text-[#7D582E]">
               About Zigo Business Solutions
             </span>
             <h1 className="mt-7 max-w-4xl text-4xl font-light leading-tight text-gray-900 md:text-6xl">
@@ -85,8 +85,8 @@ function AboutUs() {
             </div>
           </div>
 
-          <div className="relative mx-auto w-full max-w-xl rounded-[2rem] border border-[#ECD5AB]/70 bg-white p-7 shadow-xl md:p-9">
-            <div className="absolute -right-4 -top-4 h-24 w-24 rounded-3xl bg-[#ECD5AB]/35" />
+          <div className="relative mx-auto w-full max-w-xl rounded-[2rem] border border-[#E6D3BF]/70 bg-white p-7 shadow-xl md:p-9">
+            <div className="absolute -right-4 -top-4 h-24 w-24 rounded-3xl bg-[#E6D3BF]/35" />
             <div className="relative">
               <p className="text-sm font-semibold uppercase tracking-widest text-[#7D582E]">What we bring together</p>
               <h2 className="mt-3 text-3xl font-semibold text-gray-900">Connected digital capabilities</h2>
@@ -96,7 +96,7 @@ function AboutUs() {
               <div className="mt-8 grid grid-cols-2 gap-4">
                 {capabilities.map(({ icon: Icon, label }) => (
                   <div key={label} className="flex items-center gap-3 rounded-2xl bg-[#faf7f2] p-4">
-                    <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#ECD5AB] text-[#7D582E]">
+                    <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#E6D3BF] text-[#7D582E]">
                       <Icon className="h-5 w-5" strokeWidth={1.6} aria-hidden="true" />
                     </div>
                     <span className="font-semibold text-gray-800">{label}</span>
@@ -120,7 +120,7 @@ function AboutUs() {
 
           <div className="grid gap-6 md:grid-cols-2">
             <article className="rounded-3xl border border-gray-100 bg-white p-8 shadow-sm md:p-10">
-              <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-[#ECD5AB] text-[#7D582E]">
+              <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-[#E6D3BF] text-[#7D582E]">
                 <Target className="h-7 w-7" strokeWidth={1.6} aria-hidden="true" />
               </div>
               <p className="mt-7 text-sm font-semibold uppercase tracking-widest text-[#7D582E]">Our Mission</p>
@@ -130,13 +130,13 @@ function AboutUs() {
               </p>
             </article>
 
-            <article className="rounded-3xl bg-[#5f421f] p-8 text-white shadow-xl md:p-10">
-              <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-[#ECD5AB] text-[#5f421f]">
+            <article className="rounded-3xl bg-[#E6D3BF] p-8 text-[#3B2A18] shadow-xl md:p-10">
+              <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-white/70 text-[#7D582E]">
                 <Eye className="h-7 w-7" strokeWidth={1.6} aria-hidden="true" />
               </div>
-              <p className="mt-7 text-sm font-semibold uppercase tracking-widest text-[#ECD5AB]">Our Vision</p>
+              <p className="mt-7 text-sm font-semibold uppercase tracking-widest text-[#7D582E]">Our Vision</p>
               <h3 className="mt-3 text-2xl font-semibold">Help ambitious businesses grow with confidence.</h3>
-              <p className="mt-4 leading-relaxed text-white/70">
+              <p className="mt-4 leading-relaxed text-[#3B2A18]">
                 Contribute to a future where organisations can use data and digital systems responsibly, protect what matters, and adapt as their needs change.
               </p>
             </article>
@@ -158,8 +158,8 @@ function AboutUs() {
 
           <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-4">
             {values.map(({ icon: Icon, title, description }) => (
-              <article key={title} className="group rounded-2xl border border-gray-100 bg-white p-7 transition-all hover:-translate-y-1 hover:border-[#ECD5AB] hover:shadow-lg">
-                <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#ECD5AB]/60 text-[#7D582E] transition-transform group-hover:scale-110">
+              <article key={title} className="group rounded-2xl border border-gray-100 bg-white p-7 transition-all hover:-translate-y-1 hover:border-[#E6D3BF] hover:shadow-lg">
+                <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#E6D3BF]/60 text-[#7D582E] transition-transform group-hover:scale-110">
                   <Icon className="h-6 w-6" strokeWidth={1.6} aria-hidden="true" />
                 </div>
                 <h3 className="mt-6 text-xl font-semibold text-gray-900">{title}</h3>
@@ -170,27 +170,27 @@ function AboutUs() {
         </div>
       </section>
 
-      <section className="relative overflow-hidden bg-[#5f421f] px-6 py-24 text-white">
-        <div className="absolute -right-24 -top-24 h-80 w-80 rounded-full bg-white/5" />
+      <section className="relative overflow-hidden bg-[#E6D3BF] px-6 py-24 text-[#3B2A18]">
+        <div className="absolute -right-24 -top-24 h-80 w-80 rounded-full bg-white/60" />
         <div className="relative mx-auto grid max-w-7xl items-center gap-12 lg:grid-cols-2">
           <div>
-            <span className="text-sm font-semibold uppercase tracking-widest text-[#ECD5AB]">Growing With Purpose</span>
+            <span className="text-sm font-semibold uppercase tracking-widest text-[#7D582E]">Growing With Purpose</span>
             <h2 className="mt-4 text-4xl font-light leading-tight md:text-5xl">
               Building our track record through
-              <span className="font-bold text-[#ECD5AB]"> thoughtful delivery</span>
+              <span className="font-bold text-[#7D582E]"> thoughtful delivery</span>
             </h2>
-            <p className="mt-5 max-w-xl text-lg leading-relaxed text-white/70">
+            <p className="mt-5 max-w-xl text-lg leading-relaxed text-[#3B2A18]">
               We are focused on earning trust one engagement at a time through transparent collaboration, practical solutions, and results clients can evaluate for themselves.
             </p>
           </div>
 
           <div className="space-y-4">
             {commitments.map((commitment, index) => (
-              <div key={commitment} className="flex gap-4 rounded-2xl border border-white/15 bg-white/10 p-5 backdrop-blur-sm">
-                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#ECD5AB] text-sm font-bold text-[#5f421f]">
+              <div key={commitment} className="flex gap-4 rounded-2xl border border-[#7D582E]/20 bg-white/60 p-5 backdrop-blur-sm">
+                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-white/70 text-sm font-bold text-[#7D582E]">
                   {index + 1}
                 </span>
-                <p className="pt-1 leading-relaxed text-white/85">{commitment}</p>
+                <p className="pt-1 leading-relaxed text-[#3B2A18]">{commitment}</p>
               </div>
             ))}
           </div>

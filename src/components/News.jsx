@@ -39,15 +39,15 @@ function News() {
 
         <div className="grid gap-6 md:grid-cols-3">
           {challenges.map(({ icon: Icon, title, description, label }, index) => (
-            <article key={title} className="relative overflow-hidden rounded-3xl border border-gray-100 bg-gray-50 p-8 transition-all hover:-translate-y-1 hover:border-[#ECD5AB] hover:shadow-xl">
-              <span className="absolute right-6 top-5 text-6xl font-bold text-[#ECD5AB]/35">0{index + 1}</span>
-              <div className="relative flex h-14 w-14 items-center justify-center rounded-2xl bg-[#ECD5AB] text-[#7D582E]">
+            <article key={title} className="relative overflow-hidden rounded-3xl border border-gray-100 bg-gray-50 p-8 transition-all hover:-translate-y-1 hover:border-[#E6D3BF] hover:shadow-xl">
+              <span className="absolute right-6 top-5 text-6xl font-bold text-[#E6D3BF]/35">0{index + 1}</span>
+              <div className="relative flex h-14 w-14 items-center justify-center rounded-2xl bg-[#E6D3BF] text-[#7D582E]">
                 <Icon className="h-7 w-7" strokeWidth={1.6} aria-hidden="true" />
               </div>
               <p className="mt-7 text-xs font-semibold uppercase tracking-widest text-[#7D582E]">{label}</p>
               <h3 className="mt-3 text-2xl font-semibold leading-snug text-gray-900">{title}</h3>
               <p className="mt-4 leading-relaxed text-gray-500">{description}</p>
-              <Link to="/contact" className="mt-7 inline-flex items-center gap-2 font-semibold text-[#7D582E] hover:text-[#5f421f]">
+              <Link to="/contact" className="mt-7 inline-flex items-center gap-2 font-semibold text-[#7D582E] hover:text-[#7D582E] hover:underline">
                 Discuss this challenge
                 <ArrowRight className="h-4 w-4" />
               </Link>

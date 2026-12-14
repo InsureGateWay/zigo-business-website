@@ -43,7 +43,7 @@ const slides = [
 function Action({ action, primary }) {
   if (!action) return null;
   const classes = primary
-    ? 'inline-flex items-center justify-center gap-2 rounded-full bg-[#7D582E] px-7 py-3.5 font-semibold text-white hover:bg-[#5f421f]'
+    ? 'inline-flex items-center justify-center gap-2 rounded-full bg-[#7D582E] px-7 py-3.5 font-semibold text-white hover:bg-[#E6D3BF] hover:text-[#3B2A18]'
     : 'inline-flex items-center justify-center gap-2 rounded-full border border-[#7D582E]/25 px-7 py-3.5 font-semibold text-[#7D582E] hover:border-[#7D582E]';
   return <Link to={action.to} className={classes}>{action.label}{primary && <ArrowRight className='h-4 w-4' />}</Link>;
 }
@@ -76,15 +76,15 @@ export default function HeroEnterprise() {
         </div>
         <div className='grid gap-4 sm:grid-cols-2'>
           {slide.cards.map(({ icon: Icon, title, text }, index) => {
-            const content = <><div className='flex h-12 w-12 items-center justify-center rounded-2xl bg-[#ECD5AB] text-[#7D582E]'><Icon className='h-6 w-6' /></div><h2 className='mt-6 flex items-center gap-2 text-xl font-semibold text-gray-900'>{title}</h2><p className='mt-2 text-sm leading-relaxed text-gray-500'>{text}</p></>;
-            const classes = `rounded-3xl border border-[#ECD5AB]/60 bg-[#faf7f2] p-7 shadow-sm transition hover:-translate-y-1 hover:shadow-lg ${index % 2 ? 'sm:translate-y-7' : ''}`;
+            const content = <><div className='flex h-12 w-12 items-center justify-center rounded-2xl bg-[#E6D3BF] text-[#7D582E]'><Icon className='h-6 w-6' /></div><h2 className='mt-6 flex items-center gap-2 text-xl font-semibold text-gray-900'>{title}</h2><p className='mt-2 text-sm leading-relaxed text-gray-500'>{text}</p></>;
+            const classes = `rounded-3xl border border-[#E6D3BF]/60 bg-[#faf7f2] p-7 shadow-sm transition hover:-translate-y-1 hover:shadow-lg ${index % 2 ? 'sm:translate-y-7' : ''}`;
             return <article key={title} className={classes}>{content}</article>;
           })}
         </div>
       </div>
-      <div className='relative mx-auto mt-8 flex max-w-7xl flex-wrap items-center justify-between gap-4 border-t border-[#ECD5AB]/60 pt-5'>
+      <div className='relative mx-auto mt-8 flex max-w-7xl flex-wrap items-center justify-between gap-4 border-t border-[#E6D3BF]/60 pt-5'>
         <div className='flex items-center gap-2' role='tablist' aria-label='Choose hero slide'>
-          {slides.map((item, index) => <button key={item.id} type='button' onClick={() => setActive(index)} className={`h-2.5 rounded-full transition-all ${active === index ? 'w-10 bg-[#7D582E]' : 'w-2.5 bg-[#ECD5AB] hover:bg-[#a87a4a]'}`} aria-label={`Show ${item.eyebrow}`} aria-selected={active === index} role='tab' />)}
+          {slides.map((item, index) => <button key={item.id} type='button' onClick={() => setActive(index)} className={`h-2.5 rounded-full transition-all ${active === index ? 'w-10 bg-[#7D582E]' : 'w-2.5 bg-[#E6D3BF] hover:bg-[#a87a4a]'}`} aria-label={`Show ${item.eyebrow}`} aria-selected={active === index} role='tab' />)}
         </div>
         <div className='flex items-center gap-2'>
           <button type='button' onClick={() => move(-1)} className='rounded-full border border-[#7D582E]/20 p-2.5 text-[#7D582E] hover:bg-[#faf7f2]' aria-label='Previous slide'><ArrowLeft className='h-5 w-5' /></button>

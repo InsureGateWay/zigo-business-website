@@ -237,7 +237,7 @@ function ChatBot() {
                       setInputValue(reply.action);
                       setTimeout(handleSendMessage, 100);
                     }}
-                    className="flex-shrink-0 px-3 py-1.5 text-xs bg-white border border-[#7D582E]/20 text-[#7D582E] rounded-full hover:bg-[#ECD5AB] hover:border-[#7D582E] transition-all duration-200"
+                    className="flex-shrink-0 px-3 py-1.5 text-xs bg-white border border-[#7D582E]/20 text-[#7D582E] rounded-full hover:bg-[#E6D3BF] hover:border-[#7D582E] transition-all duration-200"
                   >
                     {reply.label}
                   </button>

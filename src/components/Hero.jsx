@@ -37,14 +37,14 @@ function Hero() {
                 <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-10">
                   <div className="relative">
                     <div className="relative w-56 h-32">
-                      <div className="absolute inset-0 bg-[#ECD5AB] rounded-full opacity-40 animate-cloud-pulse" />
-                      <div className="absolute -top-8 left-6 w-28 h-28 bg-[#ECD5AB] rounded-full opacity-40 animate-cloud-pulse" style={{ animationDelay: '0.3s' }} />
-                      <div className="absolute -top-6 right-6 w-24 h-24 bg-[#ECD5AB] rounded-full opacity-40 animate-cloud-pulse" style={{ animationDelay: '0.6s' }} />
-                      <div className="absolute -bottom-4 left-12 w-16 h-16 bg-[#ECD5AB] rounded-full opacity-40 animate-cloud-pulse" style={{ animationDelay: '0.9s' }} />
-                      <div className="absolute -bottom-4 right-12 w-20 h-20 bg-[#ECD5AB] rounded-full opacity-40 animate-cloud-pulse" style={{ animationDelay: '1.2s' }} />
+                      <div className="absolute inset-0 bg-[#E6D3BF] rounded-full opacity-40 animate-cloud-pulse" />
+                      <div className="absolute -top-8 left-6 w-28 h-28 bg-[#E6D3BF] rounded-full opacity-40 animate-cloud-pulse" style={{ animationDelay: '0.3s' }} />
+                      <div className="absolute -top-6 right-6 w-24 h-24 bg-[#E6D3BF] rounded-full opacity-40 animate-cloud-pulse" style={{ animationDelay: '0.6s' }} />
+                      <div className="absolute -bottom-4 left-12 w-16 h-16 bg-[#E6D3BF] rounded-full opacity-40 animate-cloud-pulse" style={{ animationDelay: '0.9s' }} />
+                      <div className="absolute -bottom-4 right-12 w-20 h-20 bg-[#E6D3BF] rounded-full opacity-40 animate-cloud-pulse" style={{ animationDelay: '1.2s' }} />
                       <Cloud className="absolute inset-0 w-full h-full text-[#7D582E] p-2" strokeWidth={1.5} />
                     </div>
-                    <div className="absolute -inset-12 bg-[#ECD5AB]/20 rounded-full blur-3xl animate-pulse" />
+                    <div className="absolute -inset-12 bg-[#E6D3BF]/20 rounded-full blur-3xl animate-pulse" />
                   </div>
                 </div>
                 <div className="absolute top-4 left-4 z-20">
@@ -81,21 +81,21 @@ function Hero() {
                   <circle cx="130" cy="115" r="4" fill="#7D582E" className="animate-particle-1" />
                   <circle cx="370" cy="115" r="4" fill="#7D582E" className="animate-particle-2" />
                   <circle cx="250" cy="410" r="4" fill="#7D582E" className="animate-particle-3" />
-                  <circle cx="220" cy="195" r="4" fill="#ECD5AB" className="animate-particle-4" />
-                  <circle cx="280" cy="195" r="4" fill="#ECD5AB" className="animate-particle-5" />
-                  <circle cx="250" cy="280" r="4" fill="#ECD5AB" className="animate-particle-6" />
+                  <circle cx="220" cy="195" r="4" fill="#E6D3BF" className="animate-particle-4" />
+                  <circle cx="280" cy="195" r="4" fill="#E6D3BF" className="animate-particle-5" />
+                  <circle cx="250" cy="280" r="4" fill="#E6D3BF" className="animate-particle-6" />
                 </svg>
               </div>
             </div>
           </div>
-          <div className="mt-10 grid grid-cols-4 gap-4 rounded-2xl border border-[#ECD5AB]/60 bg-[#faf7f2] p-5">
+          <div className="mt-10 grid grid-cols-4 gap-4 rounded-2xl border border-[#E6D3BF]/60 bg-[#faf7f2] p-5">
             {[
               { icon: BriefcaseBusiness, title: 'Business First', text: 'Goal-aligned solutions' },
               { icon: ShieldCheck, title: 'Secure by Design', text: 'Protection from the start' },
               { icon: TrendingUp, title: 'Scalable Foundations', text: 'Ready for sustainable growth' },
               { icon: Wrench, title: 'Practical Delivery', text: 'Clear, usable outcomes' },
             ].map(({ icon: Icon, title, text }) => (
-              <div key={title} className="flex items-center gap-3 border-r border-[#ECD5AB]/60 last:border-r-0 px-3">
+              <div key={title} className="flex items-center gap-3 border-r border-[#E6D3BF]/60 last:border-r-0 px-3">
                 <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-white text-[#7D582E] shadow-sm">
                   <Icon className="h-5 w-5" strokeWidth={1.7} aria-hidden="true" />
                 </div>
@@ -120,11 +120,11 @@ function Hero() {
                 {/* Cloud */}
                 <div className="absolute inset-0">
                   <div className="relative w-56 h-32 mx-auto mt-4">
-                    <div className="absolute inset-0 bg-[#ECD5AB] rounded-full opacity-40 animate-cloud-pulse" />
-                    <div className="absolute -top-6 left-5 w-24 h-24 bg-[#ECD5AB] rounded-full opacity-40 animate-cloud-pulse" style={{ animationDelay: '0.3s' }} />
-                    <div className="absolute -top-4 right-5 w-20 h-20 bg-[#ECD5AB] rounded-full opacity-40 animate-cloud-pulse" style={{ animationDelay: '0.6s' }} />
-                    <div className="absolute -bottom-3 left-10 w-14 h-14 bg-[#ECD5AB] rounded-full opacity-40 animate-cloud-pulse" style={{ animationDelay: '0.9s' }} />
-                    <div className="absolute -bottom-3 right-10 w-16 h-16 bg-[#ECD5AB] rounded-full opacity-40 animate-cloud-pulse" style={{ animationDelay: '1.2s' }} />
+                    <div className="absolute inset-0 bg-[#E6D3BF] rounded-full opacity-40 animate-cloud-pulse" />
+                    <div className="absolute -top-6 left-5 w-24 h-24 bg-[#E6D3BF] rounded-full opacity-40 animate-cloud-pulse" style={{ animationDelay: '0.3s' }} />
+                    <div className="absolute -top-4 right-5 w-20 h-20 bg-[#E6D3BF] rounded-full opacity-40 animate-cloud-pulse" style={{ animationDelay: '0.6s' }} />
+                    <div className="absolute -bottom-3 left-10 w-14 h-14 bg-[#E6D3BF] rounded-full opacity-40 animate-cloud-pulse" style={{ animationDelay: '0.9s' }} />
+                    <div className="absolute -bottom-3 right-10 w-16 h-16 bg-[#E6D3BF] rounded-full opacity-40 animate-cloud-pulse" style={{ animationDelay: '1.2s' }} />
                     <Cloud className="absolute inset-0 w-full h-full text-[#7D582E] p-2" strokeWidth={1.5} />
                   </div>
                 </div>
@@ -137,9 +137,9 @@ function Hero() {
                   <circle cx="120" cy="80" r="3" fill="#7D582E" className="animate-particle-mobile-1" />
                   <circle cx="180" cy="80" r="3" fill="#7D582E" className="animate-particle-mobile-2" />
                   <circle cx="150" cy="100" r="3" fill="#7D582E" className="animate-particle-mobile-3" />
-                  <circle cx="60" cy="140" r="3" fill="#ECD5AB" className="animate-particle-mobile-4" />
-                  <circle cx="240" cy="140" r="3" fill="#ECD5AB" className="animate-particle-mobile-5" />
-                  <circle cx="150" cy="160" r="3" fill="#ECD5AB" className="animate-particle-mobile-6" />
+                  <circle cx="60" cy="140" r="3" fill="#E6D3BF" className="animate-particle-mobile-4" />
+                  <circle cx="240" cy="140" r="3" fill="#E6D3BF" className="animate-particle-mobile-5" />
+                  <circle cx="150" cy="160" r="3" fill="#E6D3BF" className="animate-particle-mobile-6" />
                 </svg>
 
                 {/* Systems */}
@@ -186,28 +186,28 @@ function Hero() {
             </p>
             <div className="grid grid-cols-4 gap-4 max-w-sm mx-auto">
               <div className="flex flex-col items-center">
-                <div className="w-9 h-9 mb-1.5 rounded-lg bg-[#ECD5AB]/50 flex items-center justify-center">
+                <div className="w-9 h-9 mb-1.5 rounded-lg bg-[#E6D3BF]/50 flex items-center justify-center">
                   <BriefcaseBusiness className="w-4 h-4 text-[#7D582E]" strokeWidth={1.7} aria-hidden="true" />
                 </div>
                 <div className="text-base font-semibold text-[#7D582E]">Business</div>
                 <div className="text-[10px] text-gray-400 tracking-wider uppercase">First</div>
               </div>
               <div className="flex flex-col items-center">
-                <div className="w-9 h-9 mb-1.5 rounded-lg bg-[#ECD5AB]/50 flex items-center justify-center">
+                <div className="w-9 h-9 mb-1.5 rounded-lg bg-[#E6D3BF]/50 flex items-center justify-center">
                   <ShieldCheck className="w-4 h-4 text-[#7D582E]" strokeWidth={1.7} aria-hidden="true" />
                 </div>
                 <div className="text-base font-semibold text-[#7D582E]">Secure</div>
                 <div className="text-[10px] text-gray-400 tracking-wider uppercase">By Design</div>
               </div>
               <div className="flex flex-col items-center">
-                <div className="w-9 h-9 mb-1.5 rounded-lg bg-[#ECD5AB]/50 flex items-center justify-center">
+                <div className="w-9 h-9 mb-1.5 rounded-lg bg-[#E6D3BF]/50 flex items-center justify-center">
                   <TrendingUp className="w-4 h-4 text-[#7D582E]" strokeWidth={1.7} aria-hidden="true" />
                 </div>
                 <div className="text-base font-semibold text-[#7D582E]">Scalable</div>
                 <div className="text-[10px] text-gray-400 tracking-wider uppercase">Foundations</div>
               </div>
               <div className="flex flex-col items-center">
-                <div className="w-9 h-9 mb-1.5 rounded-lg bg-[#ECD5AB]/50 flex items-center justify-center">
+                <div className="w-9 h-9 mb-1.5 rounded-lg bg-[#E6D3BF]/50 flex items-center justify-center">
                   <Wrench className="w-4 h-4 text-[#7D582E]" strokeWidth={1.7} aria-hidden="true" />
                 </div>
                 <div className="text-base font-semibold text-[#7D582E]">Practical</div>

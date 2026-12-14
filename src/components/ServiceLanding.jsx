@@ -5,13 +5,13 @@ import { Link } from 'react-router-dom';
 export default function ServiceLanding({ eyebrow, title, intro, services, outcomes, cta }) {
   return (
     <main className='overflow-hidden bg-white'>
-      <section className='relative bg-[#5f421f] px-6 py-20 text-white md:py-28'>
-        <div className='absolute -right-24 -top-24 h-80 w-80 rounded-full bg-white/5' />
+      <section className='relative bg-[#E6D3BF] px-6 py-20 text-[#3B2A18] md:py-28'>
+        <div className='absolute -right-24 -top-24 h-80 w-80 rounded-full bg-white/60' />
         <div className='relative mx-auto max-w-7xl'>
-          <span className='text-sm font-semibold uppercase tracking-widest text-[#ECD5AB]'>{eyebrow}</span>
+          <span className='text-sm font-semibold uppercase tracking-widest text-[#7D582E]'>{eyebrow}</span>
           <h1 className='mt-5 max-w-4xl text-4xl font-light leading-tight md:text-6xl'>{title}</h1>
-          <p className='mt-6 max-w-3xl text-lg leading-relaxed text-white/75'>{intro}</p>
-          <Link to='/contact' className='mt-8 inline-flex items-center gap-2 rounded-full bg-[#ECD5AB] px-7 py-3.5 font-semibold text-[#5f421f] hover:bg-white'>
+          <p className='mt-6 max-w-3xl text-lg leading-relaxed text-[#3B2A18]'>{intro}</p>
+          <Link to='/contact' className='mt-8 inline-flex items-center gap-2 rounded-full bg-white/70 px-7 py-3.5 font-semibold text-[#7D582E] hover:bg-white'>
             {cta || 'Book an AI Readiness Call'} <ArrowRight className='h-4 w-4' />
           </Link>
         </div>

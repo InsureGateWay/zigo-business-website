@@ -49,21 +49,21 @@ function Footer() {
             <div className="space-y-3">
               <a
                 href="mailto:enterprise@zigoservices.com"
-                className="flex w-fit items-center gap-3 text-sm text-gray-400 transition-colors hover:text-[#ECD5AB]"
+                className="flex w-fit items-center gap-3 text-sm text-gray-400 transition-colors hover:text-[#E6D3BF]"
               >
-                <Mail className="h-5 w-5 shrink-0 text-[#ECD5AB]" strokeWidth={1.5} />
+                <Mail className="h-5 w-5 shrink-0 text-[#E6D3BF]" strokeWidth={1.5} />
                 enterprise@zigoservices.com
               </a>
-              <a href='tel:+2347033033047' className='flex w-fit items-center gap-3 text-sm text-gray-400 transition-colors hover:text-[#ECD5AB]'>
-                <Phone className='h-5 w-5 shrink-0 text-[#ECD5AB]' strokeWidth={1.5} />
+              <a href='tel:+2347033033047' className='flex w-fit items-center gap-3 text-sm text-gray-400 transition-colors hover:text-[#E6D3BF]'>
+                <Phone className='h-5 w-5 shrink-0 text-[#E6D3BF]' strokeWidth={1.5} />
                 +234 703 303 3047
               </a>
               <address className='max-w-md text-sm not-italic leading-relaxed text-gray-400'>10 Gooddy Street, Good Luck Estate, off Iwofe Road, Port Harcourt, Rivers State, Nigeria</address>
               <p className='text-sm text-gray-400'>Company registration no. 9394101</p>
             </div>
             <div className='mt-6 flex items-center gap-3' aria-label='Zigo Business Solutions social profiles'>
-              <a href='https://www.linkedin.com/company/zigo-business-solutions-ltd/' target='_blank' rel='noopener noreferrer' aria-label='Zigo Business Solutions on LinkedIn' className='flex h-10 w-10 items-center justify-center rounded-full border border-gray-700 text-sm font-bold text-gray-300 transition hover:border-[#ECD5AB] hover:text-[#ECD5AB]'>in</a>
-              <a href='https://x.com/ZigoBusiness' target='_blank' rel='noopener noreferrer' aria-label='Zigo Business Solutions on X' className='flex h-10 w-10 items-center justify-center rounded-full border border-gray-700 text-gray-300 transition hover:border-[#ECD5AB] hover:text-[#ECD5AB]'><span className='text-sm font-bold'>X</span></a>
+              <a href='https://www.linkedin.com/company/zigo-business-solutions-ltd/' target='_blank' rel='noopener noreferrer' aria-label='Zigo Business Solutions on LinkedIn' className='flex h-10 w-10 items-center justify-center rounded-full border border-gray-700 text-sm font-bold text-gray-300 transition hover:border-[#E6D3BF] hover:text-[#E6D3BF]'>in</a>
+              <a href='https://x.com/ZigoBusiness' target='_blank' rel='noopener noreferrer' aria-label='Zigo Business Solutions on X' className='flex h-10 w-10 items-center justify-center rounded-full border border-gray-700 text-gray-300 transition hover:border-[#E6D3BF] hover:text-[#E6D3BF]'><span className='text-sm font-bold'>X</span></a>
             </div>
           </div>
 
@@ -72,7 +72,7 @@ function Footer() {
             <ul className="space-y-2.5">
               {quickLinks.map(({ name, to }) => (
                 <li key={to}>
-                  <Link to={to} className="group flex items-center gap-2 text-sm text-gray-400 transition-colors hover:text-[#ECD5AB]">
+                  <Link to={to} className="group flex items-center gap-2 text-sm text-gray-400 transition-colors hover:text-[#E6D3BF]">
                     <ArrowRight className="h-3 w-3 opacity-0 transition-opacity group-hover:opacity-100" strokeWidth={2} />
                     {name}
                   </Link>
@@ -86,7 +86,7 @@ function Footer() {
             <ul className="space-y-2.5">
               {serviceLinks.map(({ name, to }) => (
                 <li key={to}>
-                  <Link to={to} className="group flex items-center gap-2 text-sm text-gray-400 transition-colors hover:text-[#ECD5AB]">
+                  <Link to={to} className="group flex items-center gap-2 text-sm text-gray-400 transition-colors hover:text-[#E6D3BF]">
                     <ArrowRight className="h-3 w-3 opacity-0 transition-opacity group-hover:opacity-100" strokeWidth={2} />
                     {name}
                   </Link>
@@ -120,7 +120,7 @@ function Footer() {
                 <li key={to}>
                   <Link
                     to={to}
-                    className="transition-colors hover:text-[#ECD5AB]"
+                    className="transition-colors hover:text-[#E6D3BF]"
                   >
                     {name}
                   </Link>

@@ -82,44 +82,44 @@ function Contact() {
 
   return (
     <main className="overflow-hidden bg-white">
-      <section className="relative bg-[#5f421f] px-6 py-20 text-white md:py-28">
-        <div className="absolute -right-24 -top-24 h-96 w-96 rounded-full bg-white/5" />
-        <div className="absolute -bottom-48 -left-28 h-[28rem] w-[28rem] rounded-full bg-[#ECD5AB]/10" />
+      <section className="relative bg-[#E6D3BF] px-6 py-20 text-[#3B2A18] md:py-28">
+        <div className="absolute -right-24 -top-24 h-96 w-96 rounded-full bg-white/60" />
+        <div className="absolute -bottom-48 -left-28 h-[28rem] w-[28rem] rounded-full bg-[#E6D3BF]/10" />
         <div className="relative mx-auto grid max-w-7xl items-center gap-12 lg:grid-cols-[1.1fr_0.9fr]">
           <div>
-            <span className="text-sm font-semibold uppercase tracking-widest text-[#ECD5AB]">Contact Zigo Business Solutions</span>
+            <span className="text-sm font-semibold uppercase tracking-widest text-[#7D582E]">Contact Zigo Business Solutions</span>
             <h1 className="mt-5 max-w-4xl text-4xl font-light leading-tight md:text-6xl">
-              Tell us what you need to <span className="font-bold text-[#ECD5AB]">solve or improve.</span>
+              Tell us what you need to <span className="font-bold text-[#7D582E]">solve or improve.</span>
             </h1>
-            <p className="mt-6 max-w-2xl text-lg leading-relaxed text-white/75">
+            <p className="mt-6 max-w-2xl text-lg leading-relaxed text-[#3B2A18]">
               Share the business challenge, the outcome you are working toward, and where you need support. We will help you identify a sensible next step.
             </p>
             <a
               href={`mailto:${contactEmail}`}
-              className="mt-8 inline-flex items-center gap-2 rounded-full bg-[#ECD5AB] px-7 py-3.5 font-semibold text-[#5f421f] transition-all hover:-translate-y-0.5 hover:bg-white hover:shadow-xl"
+              className="mt-8 inline-flex items-center gap-2 rounded-full bg-white/70 px-7 py-3.5 font-semibold text-[#7D582E] transition-all hover:-translate-y-0.5 hover:bg-white hover:shadow-xl"
             >
               Email our team
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </a>
           </div>
 
-          <aside className="rounded-3xl border border-white/15 bg-white/10 p-7 backdrop-blur-sm md:p-9" aria-label="Contact information">
-            <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-[#ECD5AB] text-[#5f421f]">
+          <aside className="rounded-3xl border border-[#7D582E]/20 bg-white/60 p-7 backdrop-blur-sm md:p-9" aria-label="Contact information">
+            <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-white/70 text-[#7D582E]">
               <Mail className="h-7 w-7" aria-hidden="true" />
             </div>
             <h2 className="mt-6 text-2xl font-semibold">Start by email</h2>
-            <a href={`mailto:${contactEmail}`} className="mt-3 block text-lg text-[#ECD5AB] underline-offset-4 hover:underline">
+            <a href={`mailto:${contactEmail}`} className="mt-3 block text-lg text-[#7D582E] underline-offset-4 hover:underline">
               {contactEmail}
             </a>
-            <a href='tel:+2347033033047' className='mt-3 flex items-center gap-2 text-lg text-[#ECD5AB] underline-offset-4 hover:underline'>
+            <a href='tel:+2347033033047' className='mt-3 flex items-center gap-2 text-lg text-[#7D582E] underline-offset-4 hover:underline'>
               <Phone className='h-5 w-5' /> +234 703 303 3047
             </a>
-            <div className='mt-5 border-t border-white/15 pt-5'>
-              <p className='text-sm font-semibold uppercase tracking-widest text-[#ECD5AB]'>Registered office</p>
-              <address className='mt-2 not-italic leading-relaxed text-white/75'>10 Gooddy Street, Good Luck Estate, off Iwofe Road, Port Harcourt, Rivers State, Nigeria</address>
-              <p className='mt-3 text-sm text-white/60'>Company registration no. 9394101</p>
+            <div className='mt-5 border-t border-[#7D582E]/20 pt-5'>
+              <p className='text-sm font-semibold uppercase tracking-widest text-[#7D582E]'>Registered office</p>
+              <address className='mt-2 not-italic leading-relaxed text-[#3B2A18]'>10 Gooddy Street, Good Luck Estate, off Iwofe Road, Port Harcourt, Rivers State, Nigeria</address>
+              <p className='mt-3 text-sm text-[#3B2A18]'>Company registration no. 9394101</p>
             </div>
-            <p className="mt-5 border-t border-white/15 pt-5 leading-relaxed text-white/70">
+            <p className="mt-5 border-t border-[#7D582E]/20 pt-5 leading-relaxed text-[#3B2A18]">
               We have intentionally listed only verified contact information. Meeting details can be agreed directly once we understand your request.
             </p>
           </aside>
@@ -160,7 +160,7 @@ function Contact() {
                     onChange={handleChange}
                     autoComplete="name"
                     required
-                    className="mt-2 w-full rounded-xl border border-gray-200 bg-white px-4 py-3 font-normal outline-none transition focus:border-[#7D582E] focus:ring-2 focus:ring-[#ECD5AB]/50"
+                    className="mt-2 w-full rounded-xl border border-gray-200 bg-white px-4 py-3 font-normal outline-none transition focus:border-[#7D582E] focus:ring-2 focus:ring-[#E6D3BF]/50"
                   />
                 </label>
                 <label className="block text-sm font-semibold text-gray-800">
@@ -172,23 +172,23 @@ function Contact() {
                     onChange={handleChange}
                     autoComplete="email"
                     required
-                    className="mt-2 w-full rounded-xl border border-gray-200 bg-white px-4 py-3 font-normal outline-none transition focus:border-[#7D582E] focus:ring-2 focus:ring-[#ECD5AB]/50"
+                    className="mt-2 w-full rounded-xl border border-gray-200 bg-white px-4 py-3 font-normal outline-none transition focus:border-[#7D582E] focus:ring-2 focus:ring-[#E6D3BF]/50"
                   />
                 </label>
               </div>
 
               {isPartnership && <>
                 <div className="grid gap-5 sm:grid-cols-2">
-                  <label className="block text-sm font-semibold text-gray-800">Partnership type<select name="partnershipType" value={formData.partnershipType} onChange={handleChange} className="mt-2 w-full rounded-xl border border-gray-200 bg-white px-4 py-3 font-normal outline-none transition focus:border-[#7D582E] focus:ring-2 focus:ring-[#ECD5AB]/50"><option value="">Select an option</option><option>Specialist work package</option><option>Co-delivery</option><option>Technical augmentation</option><option>Discovery or pilot</option><option>Integration support</option></select></label>
-                  <label className="block text-sm font-semibold text-gray-800">Engagement stage<select name="engagementStage" value={formData.engagementStage} onChange={handleChange} className="mt-2 w-full rounded-xl border border-gray-200 bg-white px-4 py-3 font-normal outline-none transition focus:border-[#7D582E] focus:ring-2 focus:ring-[#ECD5AB]/50"><option value="">Select an option</option><option>Early discovery</option><option>Proposal or bid stage</option><option>Delivery in progress</option><option>Planned programme</option></select></label>
+                  <label className="block text-sm font-semibold text-gray-800">Partnership type<select name="partnershipType" value={formData.partnershipType} onChange={handleChange} className="mt-2 w-full rounded-xl border border-gray-200 bg-white px-4 py-3 font-normal outline-none transition focus:border-[#7D582E] focus:ring-2 focus:ring-[#E6D3BF]/50"><option value="">Select an option</option><option>Specialist work package</option><option>Co-delivery</option><option>Technical augmentation</option><option>Discovery or pilot</option><option>Integration support</option></select></label>
+                  <label className="block text-sm font-semibold text-gray-800">Engagement stage<select name="engagementStage" value={formData.engagementStage} onChange={handleChange} className="mt-2 w-full rounded-xl border border-gray-200 bg-white px-4 py-3 font-normal outline-none transition focus:border-[#7D582E] focus:ring-2 focus:ring-[#E6D3BF]/50"><option value="">Select an option</option><option>Early discovery</option><option>Proposal or bid stage</option><option>Delivery in progress</option><option>Planned programme</option></select></label>
                 </div>
                 <div className="grid gap-5 sm:grid-cols-2">
-                  <label className="block text-sm font-semibold text-gray-800">Required capabilities<input type="text" name="capabilities" value={formData.capabilities} onChange={handleChange} placeholder="e.g. data engineering, AI integration" className="mt-2 w-full rounded-xl border border-gray-200 bg-white px-4 py-3 font-normal outline-none transition placeholder:text-gray-400 focus:border-[#7D582E] focus:ring-2 focus:ring-[#ECD5AB]/50" /></label>
-                  <label className="block text-sm font-semibold text-gray-800">Expected start date<input type="text" name="startDate" value={formData.startDate} onChange={handleChange} placeholder="e.g. October 2026" className="mt-2 w-full rounded-xl border border-gray-200 bg-white px-4 py-3 font-normal outline-none transition placeholder:text-gray-400 focus:border-[#7D582E] focus:ring-2 focus:ring-[#ECD5AB]/50" /></label>
+                  <label className="block text-sm font-semibold text-gray-800">Required capabilities<input type="text" name="capabilities" value={formData.capabilities} onChange={handleChange} placeholder="e.g. data engineering, AI integration" className="mt-2 w-full rounded-xl border border-gray-200 bg-white px-4 py-3 font-normal outline-none transition placeholder:text-gray-400 focus:border-[#7D582E] focus:ring-2 focus:ring-[#E6D3BF]/50" /></label>
+                  <label className="block text-sm font-semibold text-gray-800">Expected start date<input type="text" name="startDate" value={formData.startDate} onChange={handleChange} placeholder="e.g. October 2026" className="mt-2 w-full rounded-xl border border-gray-200 bg-white px-4 py-3 font-normal outline-none transition placeholder:text-gray-400 focus:border-[#7D582E] focus:ring-2 focus:ring-[#E6D3BF]/50" /></label>
                 </div>
                 <div className="grid gap-5 sm:grid-cols-2">
-                  <label className="block text-sm font-semibold text-gray-800">Delivery location<input type="text" name="deliveryLocation" value={formData.deliveryLocation} onChange={handleChange} placeholder="Remote, onsite or hybrid" className="mt-2 w-full rounded-xl border border-gray-200 bg-white px-4 py-3 font-normal outline-none transition placeholder:text-gray-400 focus:border-[#7D582E] focus:ring-2 focus:ring-[#ECD5AB]/50" /></label>
-                  <label className="block text-sm font-semibold text-gray-800">Confidentiality requirements<input type="text" name="confidentiality" value={formData.confidentiality} onChange={handleChange} placeholder="e.g. NDA required" className="mt-2 w-full rounded-xl border border-gray-200 bg-white px-4 py-3 font-normal outline-none transition placeholder:text-gray-400 focus:border-[#7D582E] focus:ring-2 focus:ring-[#ECD5AB]/50" /></label>
+                  <label className="block text-sm font-semibold text-gray-800">Delivery location<input type="text" name="deliveryLocation" value={formData.deliveryLocation} onChange={handleChange} placeholder="Remote, onsite or hybrid" className="mt-2 w-full rounded-xl border border-gray-200 bg-white px-4 py-3 font-normal outline-none transition placeholder:text-gray-400 focus:border-[#7D582E] focus:ring-2 focus:ring-[#E6D3BF]/50" /></label>
+                  <label className="block text-sm font-semibold text-gray-800">Confidentiality requirements<input type="text" name="confidentiality" value={formData.confidentiality} onChange={handleChange} placeholder="e.g. NDA required" className="mt-2 w-full rounded-xl border border-gray-200 bg-white px-4 py-3 font-normal outline-none transition placeholder:text-gray-400 focus:border-[#7D582E] focus:ring-2 focus:ring-[#E6D3BF]/50" /></label>
                 </div>
               </>}
 
@@ -201,7 +201,7 @@ function Contact() {
                     value={formData.organization}
                     onChange={handleChange}
                     autoComplete="organization"
-                    className="mt-2 w-full rounded-xl border border-gray-200 bg-white px-4 py-3 font-normal outline-none transition focus:border-[#7D582E] focus:ring-2 focus:ring-[#ECD5AB]/50"
+                    className="mt-2 w-full rounded-xl border border-gray-200 bg-white px-4 py-3 font-normal outline-none transition focus:border-[#7D582E] focus:ring-2 focus:ring-[#E6D3BF]/50"
                   />
                 </label>
                 <label className="block text-sm font-semibold text-gray-800">
@@ -210,7 +210,7 @@ function Contact() {
                     name="interest"
                     value={formData.interest}
                     onChange={handleChange}
-                    className="mt-2 w-full rounded-xl border border-gray-200 bg-white px-4 py-3 font-normal outline-none transition focus:border-[#7D582E] focus:ring-2 focus:ring-[#ECD5AB]/50"
+                    className="mt-2 w-full rounded-xl border border-gray-200 bg-white px-4 py-3 font-normal outline-none transition focus:border-[#7D582E] focus:ring-2 focus:ring-[#E6D3BF]/50"
                   >
                     <option value="">Select an option</option>
                     <option>AI Readiness Assessment</option>
@@ -236,7 +236,7 @@ function Contact() {
                   onChange={handleChange}
                   required
                   placeholder={isPartnership ? 'Describe the client context, intended outcome, scope and any important constraints.' : 'Describe the current challenge, desired outcome, and any important timing.'}
-                  className="mt-2 w-full resize-y rounded-xl border border-gray-200 bg-white px-4 py-3 font-normal outline-none transition placeholder:text-gray-400 focus:border-[#7D582E] focus:ring-2 focus:ring-[#ECD5AB]/50"
+                  className="mt-2 w-full resize-y rounded-xl border border-gray-200 bg-white px-4 py-3 font-normal outline-none transition placeholder:text-gray-400 focus:border-[#7D582E] focus:ring-2 focus:ring-[#E6D3BF]/50"
                 />
               </label>
 
@@ -265,9 +265,9 @@ function Contact() {
           </div>
           <div className="grid gap-6 md:grid-cols-3">
             {nextSteps.map(({ icon: Icon, title, description }, index) => (
-              <article key={title} className="rounded-3xl border border-[#ECD5AB]/55 bg-white p-8">
+              <article key={title} className="rounded-3xl border border-[#E6D3BF]/55 bg-white p-8">
                 <div className="flex items-center justify-between">
-                  <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#ECD5AB]/60 text-[#7D582E]">
+                  <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#E6D3BF]/60 text-[#7D582E]">
                     <Icon className="h-6 w-6" aria-hidden="true" />
                   </div>
                   <span className="text-sm font-bold tracking-widest text-[#7D582E]/35">0{index + 1}</span>

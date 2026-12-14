@@ -49,7 +49,7 @@ export default function Navbar() {
                 <button type='button' onClick={() => setOpenMenu(openMenu === key ? null : key)} className={`flex items-center gap-1 py-2 text-sm font-medium hover:text-[#7D582E] ${menuActive(menu) ? 'text-[#7D582E]' : 'text-gray-600'}`} aria-expanded={openMenu === key}>
                   {menu.label}<ChevronDown className={`h-4 w-4 transition-transform ${openMenu === key ? 'rotate-180' : ''}`} />
                 </button>
-                {openMenu === key && <div className='absolute left-0 top-full w-64 rounded-xl border border-gray-100 bg-white py-2 shadow-xl'>{menu.items.map(([name, to]) => <Link key={to} to={to} className='block px-5 py-2.5 text-sm text-gray-600 hover:bg-[#ECD5AB]/10 hover:text-[#7D582E]'>{name}</Link>)}</div>}
+                {openMenu === key && <div className='absolute left-0 top-full w-64 rounded-xl border border-gray-100 bg-white py-2 shadow-xl'>{menu.items.map(([name, to]) => <Link key={to} to={to} className='block px-5 py-2.5 text-sm text-gray-600 hover:bg-[#E6D3BF]/10 hover:text-[#7D582E]'>{name}</Link>)}</div>}
               </div>
             ))}
             <Link to='/partners' className={navClass('/partners')}>Partner With Zigo</Link>
